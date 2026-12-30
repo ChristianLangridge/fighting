@@ -5,550 +5,207 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Christian Langridge | Olympic Taekwondo</title>
   <meta name="description" content="Started at 18 with nothing but hunger. Now competing internationally—proving that when you refuse to break, you become unbreakable.">
+  <meta name="theme-color" content="#F7F052">
+  <link rel="preload" href="fonts/nimbus-sans-bold.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
   <script src="main.js" defer></script>
 </head>
-<body>
-  <div class="min-h-screen bg-white">
-    <section class="relative min-h-screen flex items-center justify-center overflow-hidden" id="hero">
-      <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('images/hero.jpg')">
+<body id="top">
+  <header class="hero yellow">
+    <nav aria-label="Main">
+      <a href="#top">Christian Langridge</a>
+      <a href="#results">Results</a>
+      <a href="#fights">Fights</a>
+      <a href="#videos">Videos</a>
+      <a href="#partner">Partner</a>
+      <a href="#contact">Get In Touch</a>
+    </nav>
+    <div class="headline">
+      <h1><span>I WILL</span> <span class="win">WIN</span></h1>
+      <img src="images/hero.jpg" alt="Christian Langridge holding a Union Jack" width="768" height="1024" class="hero-photo">
+      <div class="hero-text">
+        <p><b>Olympic Taekwondo Fighter</b><br>No shortcuts. No excuses. No quit.</p>
+        <p>Started at 18 with nothing but hunger. Now competing internationally—proving that when you refuse to break, you become unbreakable.</p>
+        <a class="button" href="mailto:marcus.conway.management@gmail.com">Get In Touch</a>
+        <p><a href="https://instagram.com/christian.lang_" target="_blank" rel="noopener noreferrer">@christian.lang_</a></p>
       </div>
-      <div class="absolute inset-0 bg-gradient-to-br from-[#1C324B]/85 via-[#1C324B]/75 to-[#882B2D]/70">
+    </div>
+    <svg class="octagon" viewBox="0 0 100 100" aria-hidden="true"><path d="M30 1h40l29 29v40L70 99H30L1 70V30z" vector-effect="non-scaling-stroke"/></svg>
+  </header>
+
+  <main>
+    <section class="tangerine" id="results" aria-label="Results">
+      <ul class="rows results">
+        <li><strong>Gold Medal</strong> <span class="lead">British Nationals 2026</span></li>
+        <li><strong>Bronze Medal</strong> <span class="lead">British Nationals 2024</span></li>
+        <li><strong>Ranked #1</strong> <span class="lead">University Circuit 2024/25</span></li>
+        <li><strong>Top 200</strong> <span class="lead">WT World Kyorugi Ranking (May 2026)</span></li>
+        <li><strong>4 Years</strong> <span class="lead">Competitive Experience</span></li>
+      </ul>
+    </section>
+
+    <section class="walnut" id="fights">
+      <h2>Every Round.<br>Every Rep.<br>Every Day.</h2>
+      <div class="tabs" role="tablist" aria-label="Fight photos">
+        <button type="button" role="tab" id="tab-nationals" aria-controls="panel-nationals" aria-selected="true">British Nationals 2026</button>
+        <button type="button" role="tab" id="tab-grind" aria-controls="panel-grind" aria-selected="false" tabindex="-1">The Grind</button>
       </div>
-      <div class="relative z-10 max-w-7xl mx-auto px-6 md:px-12 py-20 text-center">
-        <div class="reveal" style="--from: translateY(30px); --duration: 1s; --delay: 0.2s">
-          <div class="mb-8">
-            <span class="inline-block px-6 py-2 bg-[#882B2D] text-white text-sm tracking-[0.3em] uppercase font-medium">Olympic Taekwondo Fighter</span>
-          </div>
-          <h1 class="text-7xl md:text-9xl font-bold text-white mb-8 tracking-tight leading-none">
-            I WILL
-            <span class="block text-[#9A6D2B]">WIN</span>
-          </h1>
-          <p class="text-xl md:text-2xl text-[#AE9597] max-w-3xl mx-auto mb-6 leading-relaxed font-light">No shortcuts. No excuses. No quit.</p>
-          <p class="text-lg md:text-xl text-white/80 max-w-3xl mx-auto mb-12 leading-relaxed">Started at 18 with nothing but hunger. Now competing internationally—proving that when you refuse to break, you become unbreakable.</p>
-          <div class="flex flex-col items-center gap-8 reveal" style="--from: translateY(20px); --duration: 0.8s; --delay: 0.6s">
-            <a href="mailto:marcus.conway.management@gmail.com" class="inline-flex items-center justify-center gap-2 whitespace-nowrap font-medium focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 h-9 bg-[#882B2D] hover:bg-[#9A6D2B] text-white px-12 py-7 text-lg rounded-none transition-all duration-300 shadow-2xl hover:shadow-[#882B2D]/50 group flex items-center gap-3">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5" aria-hidden="true">
-                <rect width="20" height="16" x="2" y="4" rx="2"/>
-                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
-              </svg>
-              Get In Touch
-              <span class="inline-block transition-transform group-hover:translate-x-1">→</span>
-            </a>
-            <a href="https://instagram.com/christian.lang_" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 text-[#AE9597] hover:text-[#9A6D2B] transition-colors duration-300 group">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6" aria-hidden="true">
-                <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
-                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
-                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
-              </svg>
-              <span class="text-sm tracking-wider">@christian.lang_</span>
-            </a>
-          </div>
+      <div role="tabpanel" id="panel-nationals" aria-labelledby="tab-nationals">
+        <div class="photos">
+          <figure>
+            <img src="images/nationals-champion.jpg" alt="British National Champion 2026" width="1200" height="1600" loading="lazy">
+            <figcaption>British National Champion 2026</figcaption>
+          </figure>
+          <figure>
+            <img src="images/nationals-roar.jpg" alt="Champion's roar" width="1600" height="1066" loading="lazy">
+            <figcaption>Champion's roar</figcaption>
+          </figure>
+          <figure>
+            <img src="images/nationals-final.jpg" alt="Final round striking" width="1600" height="1066" loading="lazy">
+            <figcaption>Final round striking</figcaption>
+          </figure>
+          <figure>
+            <img src="images/nationals-focus.jpg" alt="Focus before the final" width="1600" height="1066" loading="lazy">
+            <figcaption>Focus before the final</figcaption>
+          </figure>
         </div>
       </div>
-      <div class="absolute bottom-12 left-1/2 bounce">
-        <div class="w-6 h-10 border-2 border-[#AE9597] rounded-full flex justify-center pt-2">
-          <div class="w-1 h-3 bg-[#AE9597] rounded-full">
-          </div>
+      <div role="tabpanel" id="panel-grind" aria-labelledby="tab-grind" hidden>
+        <div class="photos">
+          <figure>
+            <img src="images/fight-competition-intensity.jpg" alt="Competition intensity" width="640" height="1024" loading="lazy">
+            <figcaption>Competition intensity</figcaption>
+          </figure>
+          <figure>
+            <img src="images/fight-dynamic-striking.jpg" alt="Dynamic striking" width="1024" height="683" loading="lazy">
+            <figcaption>Dynamic striking</figcaption>
+          </figure>
+          <figure>
+            <img src="images/fight-tactical-precision.jpg" alt="Tactical precision" width="768" height="1024" loading="lazy">
+            <figcaption>Tactical precision</figcaption>
+          </figure>
+          <figure>
+            <img src="images/fight-raw-emotion.jpg" alt="Raw emotion" width="1024" height="683" loading="lazy">
+            <figcaption>Raw emotion</figcaption>
+          </figure>
+          <figure>
+            <img src="images/fight-strategic-execution.jpg" alt="Strategic execution" width="683" height="1024" loading="lazy">
+            <figcaption>Strategic execution</figcaption>
+          </figure>
+          <figure>
+            <img src="images/fight-dynamic-movement.jpg" alt="Dynamic movement" width="1024" height="683" loading="lazy">
+            <figcaption>Dynamic movement</figcaption>
+          </figure>
         </div>
       </div>
     </section>
-    <section class="py-24 bg-gradient-to-b from-white to-gray-50">
-      <div class="max-w-7xl mx-auto px-6 md:px-12">
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6 reveal" style="--from: translateY(50px); --duration: 0.8s">
-          <div class="reveal" style="--from: translateY(30px); --duration: 0.6s">
-            <div class="rounded-xl border text-card-foreground p-8 text-center border-none shadow-lg hover:shadow-2xl transition-all duration-500 bg-white group hover:bg-gradient-to-br hover:from-white hover:to-gray-50">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12 mx-auto mb-4 text-[#882B2D] transition-transform group-hover:scale-110 duration-300" aria-hidden="true">
-                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/>
-                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/>
-                <path d="M4 22h16"/>
-                <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/>
-                <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/>
-                <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/>
-              </svg>
-              <h3 class="text-3xl font-bold text-[#1C324B] mb-2">Gold Medal</h3>
-              <p class="text-sm text-gray-600 tracking-wide uppercase">British Nationals 2026</p>
-            </div>
+
+    <section class="pine" id="videos">
+      <h2>Watch The Journey</h2>
+      <p class="lead">From the mat to the medal stand—witness the intensity, skill, and dedication</p>
+      <div class="videos">
+        <figure class="wide">
+          <div class="video">
+            <button type="button" data-youtube="bDKf5xbvhx4" aria-label="Play British Nationals 2026 Prep"><img src="images/video-british-nationals.jpg" alt="British Nationals 2026 Prep" width="1024" height="576" loading="lazy"><span class="play">Play</span></button>
           </div>
-          <div class="reveal" style="--from: translateY(30px); --duration: 0.6s; --delay: 0.1s">
-            <div class="rounded-xl border text-card-foreground p-8 text-center border-none shadow-lg hover:shadow-2xl transition-all duration-500 bg-white group hover:bg-gradient-to-br hover:from-white hover:to-gray-50">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12 mx-auto mb-4 text-[#9A6D2B] transition-transform group-hover:scale-110 duration-300" aria-hidden="true">
-                <path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/>
-                <circle cx="12" cy="8" r="6"/>
-              </svg>
-              <h3 class="text-3xl font-bold text-[#1C324B] mb-2">Bronze Medal</h3>
-              <p class="text-sm text-gray-600 tracking-wide uppercase">British Nationals 2024</p>
-            </div>
+          <figcaption>British Nationals 2026 Prep <a href="https://www.youtube.com/watch?v=bDKf5xbvhx4" target="_blank" rel="noopener noreferrer">YouTube</a></figcaption>
+        </figure>
+        <figure>
+          <div class="video">
+            <button type="button" data-youtube="yLyYyexW2eA" aria-label="Play Oujda Morocco Open 2026 Prep"><img src="images/video-oujda-open.jpg" alt="Oujda Morocco Open 2026 Prep" width="576" height="1024" loading="lazy"><span class="play">Play</span></button>
           </div>
-          <div class="reveal" style="--from: translateY(30px); --duration: 0.6s; --delay: 0.2s">
-            <div class="rounded-xl border text-card-foreground p-8 text-center border-none shadow-lg hover:shadow-2xl transition-all duration-500 bg-white group hover:bg-gradient-to-br hover:from-white hover:to-gray-50">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12 mx-auto mb-4 text-[#882B2D] transition-transform group-hover:scale-110 duration-300" aria-hidden="true">
-                <circle cx="12" cy="12" r="10"/>
-                <circle cx="12" cy="12" r="6"/>
-                <circle cx="12" cy="12" r="2"/>
-              </svg>
-              <h3 class="text-3xl font-bold text-[#1C324B] mb-2">Ranked #1</h3>
-              <p class="text-sm text-gray-600 tracking-wide uppercase">University Circuit 2024/25</p>
-            </div>
+          <figcaption>Oujda Morocco Open 2026 Prep <a href="https://www.youtube.com/watch?v=yLyYyexW2eA" target="_blank" rel="noopener noreferrer">YouTube</a></figcaption>
+        </figure>
+        <figure>
+          <div class="video">
+            <button type="button" data-youtube="sXXXwgVtN2g" aria-label="Play Riga Open 2025 Prep"><img src="images/video-riga-open.jpg" alt="Riga Open 2025 Prep" width="1080" height="1422" loading="lazy"><span class="play">Play</span></button>
           </div>
-          <div class="reveal" style="--from: translateY(30px); --duration: 0.6s; --delay: 0.3s">
-            <div class="rounded-xl border text-card-foreground p-8 text-center border-none shadow-lg hover:shadow-2xl transition-all duration-500 bg-white group hover:bg-gradient-to-br hover:from-white hover:to-gray-50">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12 mx-auto mb-4 text-[#9A6D2B] transition-transform group-hover:scale-110 duration-300" aria-hidden="true">
-                <circle cx="12" cy="12" r="10"/>
-                <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/>
-                <path d="M2 12h20"/>
-              </svg>
-              <h3 class="text-3xl font-bold text-[#1C324B] mb-2">Top 200</h3>
-              <p class="text-sm text-gray-600 tracking-wide uppercase">WT World Kyorugi Ranking (May 2026)</p>
-            </div>
+          <figcaption>Riga Open 2025 Prep <a href="https://www.youtube.com/watch?v=sXXXwgVtN2g" target="_blank" rel="noopener noreferrer">YouTube</a></figcaption>
+        </figure>
+        <figure>
+          <div class="video">
+            <button type="button" data-youtube="aUlR-RK2dj0" aria-label="Play Polish Open 2025 Ringside"><img src="images/video-polish-open.jpg" alt="Polish Open 2025 Ringside" width="1080" height="1920" loading="lazy"><span class="play">Play</span></button>
           </div>
-          <div class="reveal" style="--from: translateY(30px); --duration: 0.6s; --delay: 0.4s">
-            <div class="rounded-xl border text-card-foreground p-8 text-center border-none shadow-lg hover:shadow-2xl transition-all duration-500 bg-white group hover:bg-gradient-to-br hover:from-white hover:to-gray-50">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12 mx-auto mb-4 text-[#AE9597] transition-transform group-hover:scale-110 duration-300" aria-hidden="true">
-                <path d="M8 2v4"/>
-                <path d="M16 2v4"/>
-                <rect width="18" height="18" x="3" y="4" rx="2"/>
-                <path d="M3 10h18"/>
-              </svg>
-              <h3 class="text-3xl font-bold text-[#1C324B] mb-2">4 Years</h3>
-              <p class="text-sm text-gray-600 tracking-wide uppercase">Competitive Experience</p>
-            </div>
-          </div>
+          <figcaption>Polish Open 2025 Ringside <a href="https://www.youtube.com/watch?v=aUlR-RK2dj0" target="_blank" rel="noopener noreferrer">YouTube</a></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="yellow" id="next">
+      <h2>Upcoming Competitions &amp; Training</h2>
+      <p class="lead">The road to the next podium — where I'll be competing and the work that gets me there</p>
+      <ul class="rows next">
+        <li><h3>British Nationals 2027</h3> <p><b>Dates to be confirmed</b> Returning to defend the national title in the senior division</p></li>
+        <li><h3>International Ranking Events</h3> <p><b>2027 season</b> World Taekwondo ranking circuit — building on a top 200 world ranking</p></li>
+        <li><h3>Twice-Daily Sessions</h3> <p><b>Weekly — London</b> Strength and conditioning, footwork drills and live sparring, six days a week</p></li>
+        <li><h3>Squad Sparring Camps</h3> <p><b>Monthly</b> Training blocks with national-level partners to sharpen timing and tactics</p></li>
+      </ul>
+    </section>
+
+    <section class="orange" id="partner">
+      <h2>Build Something Real</h2>
+      <p class="lead">Strategic partnerships built on authentic athleticism and unwavering commitment</p>
+      <div class="offers">
+        <div>
+          <h3>Live Demonstrations &amp; Training</h3>
+          <p>Interactive demos, personal tutoring sessions, and fitness challenges showcasing elite taekwondo techniques</p>
+        </div>
+        <div>
+          <h3>Content Collaboration</h3>
+          <p>Co-create compelling video content, blog posts, and podcasts that connect with your audience</p>
+        </div>
+        <div>
+          <h3>Product Endorsements</h3>
+          <p>Signature product lines and limited-edition endorsements backed by authentic athletic credibility</p>
+        </div>
+        <div>
+          <h3>Brand Appearances</h3>
+          <p>Elevate your events with athlete presence at press conferences, brand launches, and tournaments</p>
+        </div>
+        <div>
+          <h3>Combat Sport Product Consulting</h3>
+          <p>Expert insights for developing combat sport product lines—from gear design to performance optimization based on elite competition experience</p>
+        </div>
+        <div>
+          <h3>Behind-the-Scenes Access</h3>
+          <p>Exclusive content from training sessions, lifestyle glimpses, and competition preparation</p>
+        </div>
+      </div>
+      <a class="button" href="mailto:marcus.conway.management@gmail.com">Let's Create Together</a>
+    </section>
+
+    <section class="walnut story" id="story">
+      <h2>Built Different Because I Had To Be</h2>
+      <div class="split">
+        <img src="images/training.jpg" class="crop" alt="Christian Langridge at training" width="473" height="1024" loading="lazy">
+        <div>
+          <p class="lead">I'm Christian Langridge. San Francisco grown. London forged. Olympic Taekwondo fighter.</p>
+          <p>At 18, I walked into a university taekwondo gym with zero pedigree. No junior championships. No development squads. No connections. Just an underground sport where entry costs—financially, physically, mentally—made it nearly impossible for latecomers to break through.</p>
+          <p>While others had been training since childhood, I was starting from scratch. Every session meant closing a gap that shouldn't have been closeable. Four years to reach international level competition. Most athletes take a decade. Some never get there at all.</p>
+          <p>Explosiveness. Advanced footwork. Using height strategically—attacking from angles opponents don't expect. Breaking their tempo before they can establish rhythm. My style isn't traditional because I learned the sport without traditional constraints.</p>
+          <p><b>Strategic decisioning. Implementing tactics in real-time. Reliant on simple, efficient techniques—nothing flashy, nothing wasted. Just pure physics applied at the right moment.</b></p>
         </div>
       </div>
     </section>
-    <section class="py-32 bg-black relative overflow-hidden">
-      <div class="max-w-7xl mx-auto px-6 md:px-12 relative z-10">
-        <div class="text-center mb-16 reveal" style="--from: translateY(30px); --duration: 0.8s">
-          <span class="text-[#9A6D2B] text-sm tracking-[0.3em] uppercase font-medium mb-4 block">The Grind</span>
-          <h2 class="text-5xl md:text-6xl font-bold text-white mb-6 leading-tight">Every Round. Every Rep. Every Day.</h2>
-        </div>
-        <div class="w-full">
-          <div role="tablist" aria-orientation="horizontal" class="justify-center text-muted-foreground mx-auto mb-12 grid w-full max-w-md grid-cols-2 h-auto rounded-none bg-white/10 p-1 border border-white/15">
-            <button type="button" role="tab" aria-selected="true" aria-controls="panel-nationals" data-state="active" id="tab-nationals" class="inline-flex items-center justify-center font-medium ring-offset-background transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 data-[state=active]:shadow rounded-none py-3 text-[11px] sm:text-xs tracking-[0.2em] uppercase text-white/60 data-[state=active]:bg-[#882B2D] data-[state=active]:text-white" tabindex="0">British Nationals 2026</button>
-            <button type="button" role="tab" aria-selected="false" aria-controls="panel-grind" data-state="inactive" id="tab-grind" class="inline-flex items-center justify-center font-medium ring-offset-background transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 data-[state=active]:shadow rounded-none py-3 text-[11px] sm:text-xs tracking-[0.2em] uppercase text-white/60 data-[state=active]:bg-[#882B2D] data-[state=active]:text-white" tabindex="-1">The Grind</button>
-          </div>
-          <div data-state="active" role="tabpanel" aria-labelledby="tab-nationals" id="panel-nationals" tabindex="0" class="mt-2 ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2">
-            <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
-              <div class="relative aspect-square overflow-hidden group cursor-pointer reveal" style="--from: scale(0.9); --duration: 0.6s">
-                <img src="images/nationals-champion.jpg" alt="British National Champion 2026" class="w-full h-full object-cover transition-all duration-700 group-hover:scale-110 grayscale group-hover:grayscale-0" loading="lazy">
-                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
-                  <p class="text-white text-sm tracking-wider uppercase">British National Champion 2026</p>
-                </div>
-              </div>
-              <div class="relative aspect-square overflow-hidden group cursor-pointer reveal" style="--from: scale(0.9); --duration: 0.6s; --delay: 0.1s">
-                <img src="images/nationals-roar.jpg" alt="Champion's roar" class="w-full h-full object-cover transition-all duration-700 group-hover:scale-110 grayscale group-hover:grayscale-0" loading="lazy">
-                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
-                  <p class="text-white text-sm tracking-wider uppercase">Champion's roar</p>
-                </div>
-              </div>
-              <div class="relative aspect-square overflow-hidden group cursor-pointer reveal" style="--from: scale(0.9); --duration: 0.6s; --delay: 0.2s">
-                <img src="images/nationals-final.jpg" alt="Final round striking" class="w-full h-full object-cover transition-all duration-700 group-hover:scale-110 grayscale group-hover:grayscale-0" loading="lazy">
-                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
-                  <p class="text-white text-sm tracking-wider uppercase">Final round striking</p>
-                </div>
-              </div>
-              <div class="relative aspect-square overflow-hidden group cursor-pointer reveal" style="--from: scale(0.9); --duration: 0.6s; --delay: 0.3s">
-                <img src="images/nationals-focus.jpg" alt="Focus before the final" class="w-full h-full object-cover transition-all duration-700 group-hover:scale-110 grayscale group-hover:grayscale-0" loading="lazy">
-                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
-                  <p class="text-white text-sm tracking-wider uppercase">Focus before the final</p>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div data-state="inactive" role="tabpanel" aria-labelledby="tab-grind" hidden id="panel-grind" tabindex="0" class="mt-2 ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2">
-            <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
-              <div class="relative aspect-square overflow-hidden group cursor-pointer reveal" style="--from: scale(0.9); --duration: 0.6s">
-                <img src="images/fight-competition-intensity.jpg" alt="Competition intensity" class="w-full h-full object-cover transition-all duration-700 group-hover:scale-110 grayscale group-hover:grayscale-0" loading="lazy">
-                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
-                  <p class="text-white text-sm tracking-wider uppercase">Competition intensity</p>
-                </div>
-              </div>
-              <div class="relative aspect-square overflow-hidden group cursor-pointer reveal" style="--from: scale(0.9); --duration: 0.6s; --delay: 0.1s">
-                <img src="images/fight-dynamic-striking.jpg" alt="Dynamic striking" class="w-full h-full object-cover transition-all duration-700 group-hover:scale-110 grayscale group-hover:grayscale-0" loading="lazy">
-                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
-                  <p class="text-white text-sm tracking-wider uppercase">Dynamic striking</p>
-                </div>
-              </div>
-              <div class="relative aspect-square overflow-hidden group cursor-pointer reveal" style="--from: scale(0.9); --duration: 0.6s; --delay: 0.2s">
-                <img src="images/fight-tactical-precision.jpg" alt="Tactical precision" class="w-full h-full object-cover transition-all duration-700 group-hover:scale-110 grayscale group-hover:grayscale-0" loading="lazy">
-                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
-                  <p class="text-white text-sm tracking-wider uppercase">Tactical precision</p>
-                </div>
-              </div>
-              <div class="relative aspect-square overflow-hidden group cursor-pointer reveal" style="--from: scale(0.9); --duration: 0.6s; --delay: 0.3s">
-                <img src="images/fight-raw-emotion.jpg" alt="Raw emotion" class="w-full h-full object-cover transition-all duration-700 group-hover:scale-110 grayscale group-hover:grayscale-0" loading="lazy">
-                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
-                  <p class="text-white text-sm tracking-wider uppercase">Raw emotion</p>
-                </div>
-              </div>
-              <div class="relative aspect-square overflow-hidden group cursor-pointer reveal" style="--from: scale(0.9); --duration: 0.6s; --delay: 0.4s">
-                <img src="images/fight-strategic-execution.jpg" alt="Strategic execution" class="w-full h-full object-cover transition-all duration-700 group-hover:scale-110 grayscale group-hover:grayscale-0" loading="lazy">
-                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
-                  <p class="text-white text-sm tracking-wider uppercase">Strategic execution</p>
-                </div>
-              </div>
-              <div class="relative aspect-square overflow-hidden group cursor-pointer reveal" style="--from: scale(0.9); --duration: 0.6s; --delay: 0.5s">
-                <img src="images/fight-dynamic-movement.jpg" alt="Dynamic movement" class="w-full h-full object-cover transition-all duration-700 group-hover:scale-110 grayscale group-hover:grayscale-0" loading="lazy">
-                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 flex items-end p-6">
-                  <p class="text-white text-sm tracking-wider uppercase">Dynamic movement</p>
-                </div>
-              </div>
-            </div>
-          </div>
+
+    <section class="tangerine contact" id="contact">
+      <h2>Partner With Purpose.<br>Build With Grit.</h2>
+      <div class="split">
+        <img src="images/competition.jpg" alt="Christian Langridge landing a kick in competition" width="768" height="1024" loading="lazy">
+        <div>
+          <p class="lead">Work with an athlete who knows what it takes to build something from nothing. Authentic partnerships that resonate because they're earned, not given.</p>
+          <a class="button" href="mailto:marcus.conway.management@gmail.com">Get In Touch</a>
+          <p>Partnership inquiries<br>Represented by Marcus Conway Management</p>
+          <a class="email" href="mailto:marcus.conway.management@gmail.com">marcus.conway.management@gmail.com</a>
         </div>
       </div>
     </section>
-    <section class="py-32 bg-gradient-to-b from-gray-50 to-white relative overflow-hidden">
-      <div class="absolute inset-0 opacity-5">
-        <div class="absolute top-1/4 left-1/4 w-[400px] h-[400px] bg-[#9A6D2B] rounded-full filter blur-3xl">
-        </div>
-        <div class="absolute bottom-1/4 right-1/4 w-[400px] h-[400px] bg-[#882B2D] rounded-full filter blur-3xl">
-        </div>
-      </div>
-      <div class="max-w-7xl mx-auto px-6 md:px-12 relative z-10">
-        <div class="text-center mb-20 reveal" style="--from: translateY(30px); --duration: 0.8s">
-          <span class="text-[#9A6D2B] text-sm tracking-[0.3em] uppercase font-medium mb-4 block">In Action</span>
-          <h2 class="text-5xl md:text-6xl font-bold text-[#1C324B] mb-6 leading-tight">Watch The Journey</h2>
-          <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">From the mat to the medal stand—witness the intensity, skill, and dedication</p>
-        </div>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto">
-          <div class="relative group reveal md:col-span-3" style="--from: translateY(30px); --duration: 0.6s">
-            <div class="relative aspect-video overflow-hidden rounded-lg shadow-2xl bg-black">
-              <button type="button" data-youtube="bDKf5xbvhx4" class="absolute inset-0 w-full h-full cursor-pointer" aria-label="Play British Nationals 2026 Prep">
-                <img src="images/video-british-nationals.jpg" alt="British Nationals 2026 Prep" class="w-full h-full object-cover" loading="lazy">
-                <span class="absolute inset-0 bg-black/35 group-hover:bg-black/15 transition-colors duration-300">
-                </span>
-                <span class="absolute inset-0 flex items-center justify-center">
-                  <span class="w-16 h-16 rounded-full bg-[#882B2D] flex items-center justify-center shadow-2xl">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-7 h-7 text-white ml-1" aria-hidden="true">
-                      <polygon points="6 3 20 12 6 21 6 3"/>
-                    </svg>
-                  </span>
-                </span>
-              </button>
-            </div>
-            <div class="mt-3 flex items-center justify-between gap-3">
-              <p class="text-gray-500 text-xs tracking-[0.2em] uppercase">British Nationals 2026 Prep</p>
-              <a href="https://www.youtube.com/watch?v=bDKf5xbvhx4" target="_blank" rel="noopener noreferrer" class="text-[#882B2D] hover:text-[#9A6D2B] text-xs tracking-wider uppercase">Watch on YouTube</a>
-            </div>
-          </div>
-          <div class="relative group reveal" style="--from: translateY(30px); --duration: 0.6s">
-            <div class="relative aspect-[9/16] overflow-hidden rounded-lg shadow-2xl bg-black">
-              <button type="button" data-youtube="yLyYyexW2eA" class="absolute inset-0 w-full h-full cursor-pointer" aria-label="Play Oujda Morocco Open 2026 Prep">
-                <img src="images/video-oujda-open.jpg" alt="Oujda Morocco Open 2026 Prep" class="w-full h-full object-cover" loading="lazy">
-                <span class="absolute inset-0 bg-black/35 group-hover:bg-black/15 transition-colors duration-300">
-                </span>
-                <span class="absolute inset-0 flex items-center justify-center">
-                  <span class="w-16 h-16 rounded-full bg-[#882B2D] flex items-center justify-center shadow-2xl">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-7 h-7 text-white ml-1" aria-hidden="true">
-                      <polygon points="6 3 20 12 6 21 6 3"/>
-                    </svg>
-                  </span>
-                </span>
-              </button>
-            </div>
-            <div class="mt-3 flex items-center justify-between gap-3">
-              <p class="text-gray-500 text-xs tracking-[0.2em] uppercase">Oujda Morocco Open 2026 Prep</p>
-              <a href="https://www.youtube.com/watch?v=yLyYyexW2eA" target="_blank" rel="noopener noreferrer" class="text-[#882B2D] hover:text-[#9A6D2B] text-xs tracking-wider uppercase">Watch on YouTube</a>
-            </div>
-          </div>
-          <div class="relative group reveal" style="--from: translateY(30px); --duration: 0.6s; --delay: 0.1s">
-            <div class="relative aspect-[9/16] overflow-hidden rounded-lg shadow-2xl bg-black">
-              <button type="button" data-youtube="sXXXwgVtN2g" class="absolute inset-0 w-full h-full cursor-pointer" aria-label="Play Riga Open 2025 Prep">
-                <img src="images/video-riga-open.jpg" alt="Riga Open 2025 Prep" class="w-full h-full object-cover" loading="lazy">
-                <span class="absolute inset-0 bg-black/35 group-hover:bg-black/15 transition-colors duration-300">
-                </span>
-                <span class="absolute inset-0 flex items-center justify-center">
-                  <span class="w-16 h-16 rounded-full bg-[#882B2D] flex items-center justify-center shadow-2xl">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-7 h-7 text-white ml-1" aria-hidden="true">
-                      <polygon points="6 3 20 12 6 21 6 3"/>
-                    </svg>
-                  </span>
-                </span>
-              </button>
-            </div>
-            <div class="mt-3 flex items-center justify-between gap-3">
-              <p class="text-gray-500 text-xs tracking-[0.2em] uppercase">Riga Open 2025 Prep</p>
-              <a href="https://www.youtube.com/watch?v=sXXXwgVtN2g" target="_blank" rel="noopener noreferrer" class="text-[#882B2D] hover:text-[#9A6D2B] text-xs tracking-wider uppercase">Watch on YouTube</a>
-            </div>
-          </div>
-          <div class="relative group reveal" style="--from: translateY(30px); --duration: 0.6s; --delay: 0.2s">
-            <div class="relative aspect-[9/16] overflow-hidden rounded-lg shadow-2xl bg-black">
-              <button type="button" data-youtube="aUlR-RK2dj0" class="absolute inset-0 w-full h-full cursor-pointer" aria-label="Play Polish Open 2025 Ringside">
-                <img src="images/video-polish-open.jpg" alt="Polish Open 2025 Ringside" class="w-full h-full object-cover" loading="lazy">
-                <span class="absolute inset-0 bg-black/35 group-hover:bg-black/15 transition-colors duration-300">
-                </span>
-                <span class="absolute inset-0 flex items-center justify-center">
-                  <span class="w-16 h-16 rounded-full bg-[#882B2D] flex items-center justify-center shadow-2xl">
-                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-7 h-7 text-white ml-1" aria-hidden="true">
-                      <polygon points="6 3 20 12 6 21 6 3"/>
-                    </svg>
-                  </span>
-                </span>
-              </button>
-            </div>
-            <div class="mt-3 flex items-center justify-between gap-3">
-              <p class="text-gray-500 text-xs tracking-[0.2em] uppercase">Polish Open 2025 Ringside</p>
-              <a href="https://www.youtube.com/watch?v=aUlR-RK2dj0" target="_blank" rel="noopener noreferrer" class="text-[#882B2D] hover:text-[#9A6D2B] text-xs tracking-wider uppercase">Watch on YouTube</a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section class="py-32 bg-[#0B1622] relative overflow-hidden">
-      <div class="absolute inset-0 opacity-10">
-        <div class="absolute top-0 right-1/4 w-[500px] h-[500px] bg-[#9A6D2B] rounded-full filter blur-3xl">
-        </div>
-      </div>
-      <div class="max-w-7xl mx-auto px-6 md:px-12 relative z-10">
-        <div class="text-center mb-16 reveal" style="--from: translateY(30px); --duration: 0.8s">
-          <span class="text-[#9A6D2B] text-sm tracking-[0.3em] uppercase font-medium mb-4 block">What's Next</span>
-          <h2 class="text-5xl md:text-6xl font-bold text-white mb-6 leading-tight">Upcoming Competitions &amp; Training</h2>
-          <p class="text-xl text-[#AE9597] max-w-3xl mx-auto leading-relaxed">The road to the next podium — where I'll be competing and the work that gets me there</p>
-        </div>
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-5xl mx-auto">
-          <div class="reveal" style="--from: translateY(30px); --duration: 0.6s">
-            <div class="text-card-foreground p-8 h-full rounded-none border border-white/10 bg-white/5 shadow-none">
-              <div class="flex items-start justify-between gap-4 mb-6">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-9 h-9 text-[#9A6D2B]" aria-hidden="true">
-                  <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/>
-                  <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/>
-                  <path d="M4 22h16"/>
-                  <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/>
-                  <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/>
-                  <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/>
-                </svg>
-                <span class="text-[10px] tracking-[0.25em] uppercase text-[#AE9597] border border-white/20 px-3 py-1">Competition</span>
-              </div>
-              <h3 class="text-2xl font-bold text-white mb-3">British Nationals 2027</h3>
-              <p class="text-[#AE9597] leading-relaxed mb-6">Returning to defend the national title in the senior division</p>
-              <p class="text-[#9A6D2B] text-xs tracking-[0.2em] uppercase">Dates to be confirmed</p>
-            </div>
-          </div>
-          <div class="reveal" style="--from: translateY(30px); --duration: 0.6s; --delay: 0.1s">
-            <div class="text-card-foreground p-8 h-full rounded-none border border-white/10 bg-white/5 shadow-none">
-              <div class="flex items-start justify-between gap-4 mb-6">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-9 h-9 text-[#9A6D2B]" aria-hidden="true">
-                  <circle cx="12" cy="12" r="10"/>
-                  <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/>
-                  <path d="M2 12h20"/>
-                </svg>
-                <span class="text-[10px] tracking-[0.25em] uppercase text-[#AE9597] border border-white/20 px-3 py-1">Competition</span>
-              </div>
-              <h3 class="text-2xl font-bold text-white mb-3">International Ranking Events</h3>
-              <p class="text-[#AE9597] leading-relaxed mb-6">World Taekwondo ranking circuit — building on a top 200 world ranking</p>
-              <p class="text-[#9A6D2B] text-xs tracking-[0.2em] uppercase">2027 season</p>
-            </div>
-          </div>
-          <div class="reveal" style="--from: translateY(30px); --duration: 0.6s; --delay: 0.2s">
-            <div class="text-card-foreground p-8 h-full rounded-none border border-white/10 bg-white/5 shadow-none">
-              <div class="flex items-start justify-between gap-4 mb-6">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-9 h-9 text-[#9A6D2B]" aria-hidden="true">
-                  <circle cx="12" cy="12" r="10"/>
-                  <circle cx="12" cy="12" r="6"/>
-                  <circle cx="12" cy="12" r="2"/>
-                </svg>
-                <span class="text-[10px] tracking-[0.25em] uppercase text-[#AE9597] border border-white/20 px-3 py-1">Training</span>
-              </div>
-              <h3 class="text-2xl font-bold text-white mb-3">Twice-Daily Sessions</h3>
-              <p class="text-[#AE9597] leading-relaxed mb-6">Strength and conditioning, footwork drills and live sparring, six days a week</p>
-              <p class="text-[#9A6D2B] text-xs tracking-[0.2em] uppercase">Weekly — London</p>
-            </div>
-          </div>
-          <div class="reveal" style="--from: translateY(30px); --duration: 0.6s; --delay: 0.3s">
-            <div class="text-card-foreground p-8 h-full rounded-none border border-white/10 bg-white/5 shadow-none">
-              <div class="flex items-start justify-between gap-4 mb-6">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-9 h-9 text-[#9A6D2B]" aria-hidden="true">
-                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
-                  <circle cx="9" cy="7" r="4"/>
-                  <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
-                  <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
-                </svg>
-                <span class="text-[10px] tracking-[0.25em] uppercase text-[#AE9597] border border-white/20 px-3 py-1">Training</span>
-              </div>
-              <h3 class="text-2xl font-bold text-white mb-3">Squad Sparring Camps</h3>
-              <p class="text-[#AE9597] leading-relaxed mb-6">Training blocks with national-level partners to sharpen timing and tactics</p>
-              <p class="text-[#9A6D2B] text-xs tracking-[0.2em] uppercase">Monthly</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section class="py-32 bg-white relative">
-      <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-[#9A6D2B] to-transparent">
-      </div>
-      <div class="max-w-7xl mx-auto px-6 md:px-12">
-        <div class="text-center mb-20 reveal" style="--from: translateY(30px); --duration: 0.8s">
-          <span class="text-[#9A6D2B] text-sm tracking-[0.3em] uppercase font-medium mb-4 block">Partnership Opportunities</span>
-          <h2 class="text-5xl md:text-6xl font-bold text-[#1C324B] mb-6 leading-tight">Build Something Real</h2>
-          <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">Strategic partnerships built on authentic athleticism and unwavering commitment</p>
-        </div>
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
-          <div class="reveal" style="--from: scale(0.9); --duration: 0.6s">
-            <div class="rounded-xl border text-card-foreground p-8 h-full border-none shadow-md hover:shadow-2xl transition-all duration-500 group bg-gradient-to-br from-white to-gray-50 hover:from-[#1C324B] hover:to-[#882B2D]">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12 mb-6 text-[#882B2D] group-hover:text-[#9A6D2B] transition-colors duration-300" aria-hidden="true">
-                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
-                <circle cx="9" cy="7" r="4"/>
-                <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
-                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
-              </svg>
-              <h3 class="text-2xl font-bold text-[#1C324B] group-hover:text-white mb-4 transition-colors duration-300">Live Demonstrations &amp; Training</h3>
-              <p class="text-gray-600 group-hover:text-[#AE9597] leading-relaxed transition-colors duration-300">Interactive demos, personal tutoring sessions, and fitness challenges showcasing elite taekwondo techniques</p>
-            </div>
-          </div>
-          <div class="reveal" style="--from: scale(0.9); --duration: 0.6s; --delay: 0.1s">
-            <div class="rounded-xl border text-card-foreground p-8 h-full border-none shadow-md hover:shadow-2xl transition-all duration-500 group bg-gradient-to-br from-white to-gray-50 hover:from-[#1C324B] hover:to-[#882B2D]">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12 mb-6 text-[#882B2D] group-hover:text-[#9A6D2B] transition-colors duration-300" aria-hidden="true">
-                <circle cx="12" cy="12" r="10"/>
-                <circle cx="12" cy="12" r="6"/>
-                <circle cx="12" cy="12" r="2"/>
-              </svg>
-              <h3 class="text-2xl font-bold text-[#1C324B] group-hover:text-white mb-4 transition-colors duration-300">Content Collaboration</h3>
-              <p class="text-gray-600 group-hover:text-[#AE9597] leading-relaxed transition-colors duration-300">Co-create compelling video content, blog posts, and podcasts that connect with your audience</p>
-            </div>
-          </div>
-          <div class="reveal" style="--from: scale(0.9); --duration: 0.6s; --delay: 0.2s">
-            <div class="rounded-xl border text-card-foreground p-8 h-full border-none shadow-md hover:shadow-2xl transition-all duration-500 group bg-gradient-to-br from-white to-gray-50 hover:from-[#1C324B] hover:to-[#882B2D]">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12 mb-6 text-[#882B2D] group-hover:text-[#9A6D2B] transition-colors duration-300" aria-hidden="true">
-                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/>
-                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/>
-                <path d="M4 22h16"/>
-                <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/>
-                <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/>
-                <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/>
-              </svg>
-              <h3 class="text-2xl font-bold text-[#1C324B] group-hover:text-white mb-4 transition-colors duration-300">Product Endorsements</h3>
-              <p class="text-gray-600 group-hover:text-[#AE9597] leading-relaxed transition-colors duration-300">Signature product lines and limited-edition endorsements backed by authentic athletic credibility</p>
-            </div>
-          </div>
-          <div class="reveal" style="--from: scale(0.9); --duration: 0.6s; --delay: 0.3s">
-            <div class="rounded-xl border text-card-foreground p-8 h-full border-none shadow-md hover:shadow-2xl transition-all duration-500 group bg-gradient-to-br from-white to-gray-50 hover:from-[#1C324B] hover:to-[#882B2D]">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12 mb-6 text-[#882B2D] group-hover:text-[#9A6D2B] transition-colors duration-300" aria-hidden="true">
-                <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/>
-                <polyline points="16 7 22 7 22 13"/>
-              </svg>
-              <h3 class="text-2xl font-bold text-[#1C324B] group-hover:text-white mb-4 transition-colors duration-300">Brand Appearances</h3>
-              <p class="text-gray-600 group-hover:text-[#AE9597] leading-relaxed transition-colors duration-300">Elevate your events with athlete presence at press conferences, brand launches, and tournaments</p>
-            </div>
-          </div>
-          <div class="reveal" style="--from: scale(0.9); --duration: 0.6s; --delay: 0.4s">
-            <div class="rounded-xl border text-card-foreground p-8 h-full border-none shadow-md hover:shadow-2xl transition-all duration-500 group bg-gradient-to-br from-white to-gray-50 hover:from-[#1C324B] hover:to-[#882B2D]">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12 mb-6 text-[#882B2D] group-hover:text-[#9A6D2B] transition-colors duration-300" aria-hidden="true">
-                <circle cx="12" cy="12" r="10"/>
-                <circle cx="12" cy="12" r="6"/>
-                <circle cx="12" cy="12" r="2"/>
-              </svg>
-              <h3 class="text-2xl font-bold text-[#1C324B] group-hover:text-white mb-4 transition-colors duration-300">Combat Sport Product Consulting</h3>
-              <p class="text-gray-600 group-hover:text-[#AE9597] leading-relaxed transition-colors duration-300">Expert insights for developing combat sport product lines—from gear design to performance optimization based on elite competition experience</p>
-            </div>
-          </div>
-          <div class="reveal" style="--from: scale(0.9); --duration: 0.6s; --delay: 0.5s">
-            <div class="rounded-xl border text-card-foreground p-8 h-full border-none shadow-md hover:shadow-2xl transition-all duration-500 group bg-gradient-to-br from-white to-gray-50 hover:from-[#1C324B] hover:to-[#882B2D]">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12 mb-6 text-[#882B2D] group-hover:text-[#9A6D2B] transition-colors duration-300" aria-hidden="true">
-                <path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"/>
-                <circle cx="12" cy="8" r="6"/>
-              </svg>
-              <h3 class="text-2xl font-bold text-[#1C324B] group-hover:text-white mb-4 transition-colors duration-300">Behind-the-Scenes Access</h3>
-              <p class="text-gray-600 group-hover:text-[#AE9597] leading-relaxed transition-colors duration-300">Exclusive content from training sessions, lifestyle glimpses, and competition preparation</p>
-            </div>
-          </div>
-        </div>
-        <div class="text-center mt-16 reveal" style="--from: translateY(30px); --duration: 0.8s; --delay: 0.4s">
-          <a href="mailto:marcus.conway.management@gmail.com" class="inline-flex items-center justify-center gap-2 whitespace-nowrap font-medium focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 shadow h-9 bg-[#882B2D] hover:bg-[#9A6D2B] text-white px-10 py-6 text-base rounded-none transition-all duration-300">Let's Create Together</a>
-        </div>
-      </div>
-    </section>
-    <section class="py-32 bg-gradient-to-br from-[#1C324B] via-[#1C324B] to-[#882B2D] text-white relative overflow-hidden">
-      <div class="absolute inset-0 opacity-10">
-        <div class="absolute top-1/4 right-0 w-[600px] h-[600px] bg-[#9A6D2B] rounded-full filter blur-3xl">
-        </div>
-        <div class="absolute bottom-1/4 left-0 w-[600px] h-[600px] bg-[#AE9597] rounded-full filter blur-3xl">
-        </div>
-      </div>
-      <div class="max-w-7xl mx-auto px-6 md:px-12 relative z-10">
-        <div class="grid md:grid-cols-2 gap-12 items-center">
-          <div class="reveal" style="--from: translateX(-50px); --duration: 0.8s">
-            <span class="text-[#9A6D2B] text-sm tracking-[0.3em] uppercase font-medium mb-6 block">No Silver Spoon</span>
-            <h2 class="text-5xl md:text-6xl font-bold mb-12 leading-tight">Built Different Because I Had To Be</h2>
-            <div class="space-y-8 text-lg md:text-xl leading-relaxed text-[#AE9597]">
-              <p class="text-white font-light text-2xl mb-8">I'm Christian Langridge. San Francisco grown. London forged. Olympic Taekwondo fighter.</p>
-              <p>At 18, I walked into a university taekwondo gym with zero pedigree. No junior championships. No development squads. No connections. Just an underground sport where entry costs—financially, physically, mentally—made it nearly impossible for latecomers to break through.</p>
-              <p class="text-white/90">While others had been training since childhood, I was starting from scratch. Every session meant closing a gap that shouldn't have been closeable. Four years to reach international level competition. Most athletes take a decade. Some never get there at all.</p>
-              <p>Explosiveness. Advanced footwork. Using height strategically—attacking from angles opponents don't expect. Breaking their tempo before they can establish rhythm. My style isn't traditional because I learned the sport without traditional constraints.</p>
-              <p class="text-white font-medium text-xl">Strategic decisioning. Implementing tactics in real-time. Reliant on simple, efficient techniques—nothing flashy, nothing wasted. Just pure physics applied at the right moment.</p>
-            </div>
-          </div>
-          <div class="relative reveal" style="--from: translateX(50px); --duration: 0.8s; --delay: 0.2s">
-            <div class="relative aspect-[3/4] overflow-hidden rounded-lg shadow-2xl">
-              <img src="images/training.jpg" alt="Training dedication" class="w-full h-full object-cover" loading="lazy">
-              <div class="absolute inset-0 bg-gradient-to-t from-[#1C324B]/60 to-transparent">
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section class="py-32 bg-gradient-to-b from-gray-50 to-white relative overflow-hidden">
-      <div class="absolute inset-0 opacity-5">
-        <img src="images/competition.jpg" alt="Action shot" class="w-full h-full object-cover" loading="lazy">
-      </div>
-      <div class="max-w-7xl mx-auto px-6 md:px-12 relative z-10">
-        <div class="grid md:grid-cols-2 gap-16 items-center">
-          <div class="order-2 md:order-1 reveal" style="--from: translateY(30px); --duration: 0.8s">
-            <h2 class="text-5xl md:text-6xl font-bold text-[#1C324B] mb-8 leading-tight">
-              Partner With Purpose
-              <span class="block text-[#882B2D]">Build With Grit</span>
-            </h2>
-            <p class="text-xl text-gray-600 mb-12 leading-relaxed">Work with an athlete who knows what it takes to build something from nothing. Authentic partnerships that resonate because they're earned, not given.</p>
-            <a href="mailto:marcus.conway.management@gmail.com" class="inline-flex items-center justify-center gap-2 whitespace-nowrap font-medium focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-ring disabled:pointer-events-none disabled:opacity-50 [&amp;_svg]:pointer-events-none [&amp;_svg]:size-4 [&amp;_svg]:shrink-0 h-9 bg-[#882B2D] hover:bg-[#9A6D2B] text-white px-14 py-8 text-xl rounded-none transition-all duration-300 shadow-2xl hover:shadow-[#882B2D]/50 group flex items-center gap-4">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6" aria-hidden="true">
-                <rect width="20" height="16" x="2" y="4" rx="2"/>
-                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
-              </svg>
-              Get In Touch
-              <span class="inline-block transition-transform group-hover:translate-x-2">→</span>
-            </a>
-            <div class="mt-10 pt-10 border-t border-gray-200">
-              <p class="text-gray-500 text-sm tracking-wider mb-2">PARTNERSHIP INQUIRIES</p>
-              <p class="text-sm text-gray-500 mb-3">Represented by Marcus Conway Management</p>
-              <a href="mailto:marcus.conway.management@gmail.com" class="text-xl text-[#1C324B] hover:text-[#882B2D] transition-colors font-medium">marcus.conway.management@gmail.com</a>
-            </div>
-          </div>
-          <div class="order-1 md:order-2 reveal" style="--from: translateX(50px); --duration: 0.8s; --delay: 0.2s">
-            <div class="relative aspect-[3/4] rounded-lg overflow-hidden shadow-2xl">
-              <img src="images/competition.jpg" alt="Competition excellence" class="w-full h-full object-cover" loading="lazy">
-              <div class="absolute inset-0 bg-gradient-to-t from-[#1C324B]/20 to-transparent">
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <footer class="bg-[#1C324B] text-white py-12 relative overflow-hidden">
-      <div class="max-w-7xl mx-auto px-6 md:px-12 relative z-10">
-        <div class="flex flex-col md:flex-row justify-between items-center gap-6">
-          <div>
-            <h3 class="text-2xl font-bold mb-2">Christian Langridge</h3>
-            <p class="text-[#AE9597] text-sm">Olympic Taekwondo | San Francisco → London</p>
-          </div>
-          <div class="flex flex-col items-center md:items-end gap-4">
-            <a href="https://instagram.com/christian.lang_" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 text-[#AE9597] hover:text-[#9A6D2B] transition-colors duration-300">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-5 h-5" aria-hidden="true">
-                <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
-                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
-                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
-              </svg>
-              <span class="text-sm">@christian.lang_</span>
-            </a>
-            <div class="text-center md:text-right">
-              <p class="text-[#9A6D2B] font-bold text-lg mb-2 tracking-wide">I WILL WIN</p>
-              <p class="text-[#AE9597] text-sm">© 2026 All rights reserved</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </footer>
-  </div>
+  </main>
+
+  <footer class="yellow">
+    <p><b>Christian Langridge</b><br>Olympic Taekwondo | San Francisco → London</p>
+    <p><a href="https://instagram.com/christian.lang_" target="_blank" rel="noopener noreferrer">@christian.lang_</a></p>
+    <p><b>I WILL WIN</b><br>© 2026 All rights reserved</p>
+  </footer>
 </body>
 </html>
