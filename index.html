@@ -124,9 +124,9 @@
           <h2 class="text-5xl md:text-6xl font-bold text-white mb-6 leading-tight">Every Round. Every Rep. Every Day.</h2>
         </div>
         <div class="w-full">
-          <div role="tablist" aria-orientation="horizontal" class="items-center justify-center text-muted-foreground mx-auto mb-12 grid w-full max-w-md grid-cols-2 h-auto rounded-none bg-white/10 p-1 border border-white/15">
-            <button type="button" role="tab" aria-selected="true" aria-controls="panel-nationals" data-state="active" id="tab-nationals" class="inline-flex items-center justify-center whitespace-nowrap px-3 font-medium ring-offset-background transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 data-[state=active]:shadow rounded-none py-3 text-[11px] sm:text-xs tracking-[0.2em] uppercase text-white/60 data-[state=active]:bg-[#882B2D] data-[state=active]:text-white" tabindex="0">British Nationals 2026</button>
-            <button type="button" role="tab" aria-selected="false" aria-controls="panel-grind" data-state="inactive" id="tab-grind" class="inline-flex items-center justify-center whitespace-nowrap px-3 font-medium ring-offset-background transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 data-[state=active]:shadow rounded-none py-3 text-[11px] sm:text-xs tracking-[0.2em] uppercase text-white/60 data-[state=active]:bg-[#882B2D] data-[state=active]:text-white" tabindex="-1">The Grind</button>
+          <div role="tablist" aria-orientation="horizontal" class="justify-center text-muted-foreground mx-auto mb-12 grid w-full max-w-md grid-cols-2 h-auto rounded-none bg-white/10 p-1 border border-white/15">
+            <button type="button" role="tab" aria-selected="true" aria-controls="panel-nationals" data-state="active" id="tab-nationals" class="inline-flex items-center justify-center font-medium ring-offset-background transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 data-[state=active]:shadow rounded-none py-3 text-[11px] sm:text-xs tracking-[0.2em] uppercase text-white/60 data-[state=active]:bg-[#882B2D] data-[state=active]:text-white" tabindex="0">British Nationals 2026</button>
+            <button type="button" role="tab" aria-selected="false" aria-controls="panel-grind" data-state="inactive" id="tab-grind" class="inline-flex items-center justify-center font-medium ring-offset-background transition-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50 data-[state=active]:shadow rounded-none py-3 text-[11px] sm:text-xs tracking-[0.2em] uppercase text-white/60 data-[state=active]:bg-[#882B2D] data-[state=active]:text-white" tabindex="-1">The Grind</button>
           </div>
           <div data-state="active" role="tabpanel" aria-labelledby="tab-nationals" id="panel-nationals" tabindex="0" class="mt-2 ring-offset-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2">
             <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
@@ -212,23 +212,45 @@
           <h2 class="text-5xl md:text-6xl font-bold text-[#1C324B] mb-6 leading-tight">Watch The Journey</h2>
           <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">From the mat to the medal stand—witness the intensity, skill, and dedication</p>
         </div>
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
-          <div class="relative group reveal" style="--from: translateY(30px); --duration: 0.6s">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+          <div class="relative group reveal md:col-span-3" style="--from: translateY(30px); --duration: 0.6s">
             <div class="relative aspect-video overflow-hidden rounded-lg shadow-2xl bg-black">
-              <video src="videos/morocco-open-prep.mp4" class="absolute inset-0 w-full h-full object-contain" controls playsinline preload="metadata">
-              </video>
+              <button type="button" data-youtube="bDKf5xbvhx4" class="absolute inset-0 w-full h-full cursor-pointer" aria-label="Play British Nationals 2026 Prep">
+                <img src="images/video-british-nationals.jpg" alt="British Nationals 2026 Prep" class="w-full h-full object-cover" loading="lazy">
+                <span class="absolute inset-0 bg-black/35 group-hover:bg-black/15 transition-colors duration-300">
+                </span>
+                <span class="absolute inset-0 flex items-center justify-center">
+                  <span class="w-16 h-16 rounded-full bg-[#882B2D] flex items-center justify-center shadow-2xl">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-7 h-7 text-white ml-1" aria-hidden="true">
+                      <polygon points="6 3 20 12 6 21 6 3"/>
+                    </svg>
+                  </span>
+                </span>
+              </button>
             </div>
-            <p class="mt-3 text-gray-500 text-xs tracking-[0.2em] uppercase">Ouija Morocco Open 2026 Prep</p>
-            <div class="absolute inset-0 border-2 border-[#9A6D2B] rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
+            <div class="mt-3 flex items-center justify-between gap-3">
+              <p class="text-gray-500 text-xs tracking-[0.2em] uppercase">British Nationals 2026 Prep</p>
+              <a href="https://www.youtube.com/watch?v=bDKf5xbvhx4" target="_blank" rel="noopener noreferrer" class="text-[#882B2D] hover:text-[#9A6D2B] text-xs tracking-wider uppercase">Watch on YouTube</a>
             </div>
           </div>
-          <div class="relative group reveal" style="--from: translateY(30px); --duration: 0.6s; --delay: 0.2s">
-            <div class="relative aspect-video overflow-hidden rounded-lg shadow-2xl bg-black">
-              <video src="videos/british-nationals-prep.mp4" class="absolute inset-0 w-full h-full object-contain" controls playsinline preload="metadata">
-              </video>
+          <div class="relative group reveal" style="--from: translateY(30px); --duration: 0.6s">
+            <div class="relative aspect-[9/16] overflow-hidden rounded-lg shadow-2xl bg-black">
+              <button type="button" data-youtube="yLyYyexW2eA" class="absolute inset-0 w-full h-full cursor-pointer" aria-label="Play Oujda Morocco Open 2026 Prep">
+                <img src="images/video-oujda-open.jpg" alt="Oujda Morocco Open 2026 Prep" class="w-full h-full object-cover" loading="lazy">
+                <span class="absolute inset-0 bg-black/35 group-hover:bg-black/15 transition-colors duration-300">
+                </span>
+                <span class="absolute inset-0 flex items-center justify-center">
+                  <span class="w-16 h-16 rounded-full bg-[#882B2D] flex items-center justify-center shadow-2xl">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-7 h-7 text-white ml-1" aria-hidden="true">
+                      <polygon points="6 3 20 12 6 21 6 3"/>
+                    </svg>
+                  </span>
+                </span>
+              </button>
             </div>
-            <p class="mt-3 text-gray-500 text-xs tracking-[0.2em] uppercase">British National 2026 Prep</p>
-            <div class="absolute inset-0 border-2 border-[#9A6D2B] rounded-lg opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
+            <div class="mt-3 flex items-center justify-between gap-3">
+              <p class="text-gray-500 text-xs tracking-[0.2em] uppercase">Oujda Morocco Open 2026 Prep</p>
+              <a href="https://www.youtube.com/watch?v=yLyYyexW2eA" target="_blank" rel="noopener noreferrer" class="text-[#882B2D] hover:text-[#9A6D2B] text-xs tracking-wider uppercase">Watch on YouTube</a>
             </div>
           </div>
           <div class="relative group reveal" style="--from: translateY(30px); --duration: 0.6s; --delay: 0.1s">
@@ -251,7 +273,7 @@
               <a href="https://www.youtube.com/watch?v=sXXXwgVtN2g" target="_blank" rel="noopener noreferrer" class="text-[#882B2D] hover:text-[#9A6D2B] text-xs tracking-wider uppercase">Watch on YouTube</a>
             </div>
           </div>
-          <div class="relative group reveal" style="--from: translateY(30px); --duration: 0.6s; --delay: 0.3s">
+          <div class="relative group reveal" style="--from: translateY(30px); --duration: 0.6s; --delay: 0.2s">
             <div class="relative aspect-[9/16] overflow-hidden rounded-lg shadow-2xl bg-black">
               <button type="button" data-youtube="aUlR-RK2dj0" class="absolute inset-0 w-full h-full cursor-pointer" aria-label="Play Polish Open 2025 Ringside">
                 <img src="images/video-polish-open.jpg" alt="Polish Open 2025 Ringside" class="w-full h-full object-cover" loading="lazy">
@@ -489,7 +511,7 @@
             </a>
             <div class="mt-10 pt-10 border-t border-gray-200">
               <p class="text-gray-500 text-sm tracking-wider mb-2">PARTNERSHIP INQUIRIES</p>
-              <p class="text-sm text-gray-500 mb-3">Represented by Mark Conway Management</p>
+              <p class="text-sm text-gray-500 mb-3">Represented by Marcus Conway Management</p>
               <a href="mailto:marcus.conway.management@gmail.com" class="text-xl text-[#1C324B] hover:text-[#882B2D] transition-colors font-medium">marcus.conway.management@gmail.com</a>
             </div>
           </div>
@@ -521,7 +543,7 @@
             </a>
             <div class="text-center md:text-right">
               <p class="text-[#9A6D2B] font-bold text-lg mb-2 tracking-wide">I WILL WIN</p>
-              <p class="text-[#AE9597] text-sm">© 2025 All rights reserved</p>
+              <p class="text-[#AE9597] text-sm">© 2026 All rights reserved</p>
             </div>
           </div>
         </div>
