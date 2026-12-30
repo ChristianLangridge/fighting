@@ -103,6 +103,12 @@ figure { break-inside: avoid; padding-bottom: clamp(2rem, 5vw, 5rem); }
 .photos figure:nth-child(odd) img { rotate: -1.1deg; }
 .photos figure:nth-child(even) img { rotate: .9deg; }
 .photos figure:nth-child(3n) img { width: 90%; margin-left: 10%; }
+/* Nationals: a full-width photo above and below a pair, so no slot is left empty */
+.showcase { columns: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 0 var(--gutter); }
+.showcase figure:nth-child(3) img { width: 100%; margin-left: 0; }
+.showcase .wide-photo { grid-column: 1 / -1; }
+.showcase .wide-photo img { rotate: -.4deg; }
+.showcase .wide-photo:last-child img { rotate: .4deg; }
 .videos figure:nth-child(even) .video { rotate: -.8deg; }
 .videos figure:nth-child(3) .video { rotate: .7deg; }
 .crop { rotate: -1.4deg; }
@@ -157,6 +163,7 @@ footer { padding-block: 1.5rem; display: flex; flex-wrap: wrap; justify-content:
   .flag { width: 21vw; top: -13vw; right: 5vw; }
   #next h2 { margin-top: 21vw; }
   .photos { columns: 1; }
+  .showcase { grid-template-columns: 1fr; }
 }
 
 @media (prefers-reduced-motion: reduce) {
