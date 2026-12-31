@@ -19,16 +19,24 @@ tabs.forEach((tab, i) => {
   });
 });
 
+// Pause a video once it has been scrolled out of view
+const offscreen = new IntersectionObserver((entries) => {
+  for (const { isIntersecting, target } of entries) {
+    if (!isIntersecting) target.contentWindow?.postMessage('{"event":"command","func":"pauseVideo","args":[]}', 'https://www.youtube-nocookie.com');
+  }
+});
+
 // Swap a YouTube thumbnail for the player when it is clicked
 document.querySelectorAll('[data-youtube]').forEach((button) => {
   button.addEventListener('click', () => {
     const player = document.createElement('iframe');
-    player.src = `https://www.youtube-nocookie.com/embed/${button.dataset.youtube}?autoplay=1&rel=0&playsinline=1`;
+    player.src = `https://www.youtube-nocookie.com/embed/${button.dataset.youtube}?autoplay=1&rel=0&playsinline=1&enablejsapi=1`;
     player.title = button.querySelector('img').alt;
     player.allow = 'autoplay; encrypted-media; picture-in-picture; web-share';
     player.allowFullscreen = true;
     player.referrerPolicy = 'strict-origin-when-cross-origin';
     button.replaceWith(player);
     player.focus();
+    offscreen.observe(player);
   });
 });
