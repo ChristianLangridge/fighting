@@ -96,19 +96,14 @@ h1 .win { grid-area: 2 / 2; justify-self: end; z-index: 2; color: var(--red); ma
 /* Fight photos */
 .tabs { display: flex; flex-wrap: wrap; gap: .5rem 2rem; margin-bottom: 2rem; }
 .tabs button { font-size: clamp(1.25rem, 2.4vw, 2.25rem); font-weight: 700; letter-spacing: -.03em; padding: .25rem 0 .5rem; }
-.photos { columns: 2; column-gap: var(--gutter); }
-figure { break-inside: avoid; padding-bottom: clamp(2rem, 5vw, 5rem); }
+/* Each photo's width follows its shape, so a row shares one height and nothing is cropped */
+.photos { --unit: 33%; display: flex; flex-wrap: wrap; gap: 0 var(--gutter); }
+.photos figure { flex: var(--ratio, 1.5) 1 calc(var(--ratio, 1.5) * var(--unit)); }
+figure { padding-bottom: clamp(2rem, 5vw, 5rem); }
 /* Prints cut by hand and laid down slightly crooked */
 .photos img, .video, .crop { clip-path: polygon(.4% .9%, 47% 0, 99.6% .7%, 100% 52%, 99.2% 99.4%, 38% 100%, 0 98.9%, .7% 41%); }
 .photos figure:nth-child(odd) img { rotate: -1.1deg; }
 .photos figure:nth-child(even) img { rotate: .9deg; }
-.photos figure:nth-child(3n) img { width: 90%; margin-left: 10%; }
-/* Nationals: a full-width photo above and below a pair, so no slot is left empty */
-.showcase { columns: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 0 var(--gutter); }
-.showcase figure:nth-child(3) img { width: 100%; margin-left: 0; }
-.showcase .wide-photo { grid-column: 1 / -1; }
-.showcase .wide-photo img { rotate: -.4deg; }
-.showcase .wide-photo:last-child img { rotate: .4deg; }
 .videos figure:nth-child(even) .video { rotate: -.8deg; }
 .videos figure:nth-child(3) .video { rotate: .7deg; }
 .crop { rotate: -1.4deg; }
@@ -119,7 +114,10 @@ figcaption a { font-weight: 400; flex: none; }
 .videos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 var(--gutter); }
 .videos .wide { grid-column: 1 / -1; }
 .video { position: relative; aspect-ratio: 9 / 16; background: var(--ink); }
-.wide .video { aspect-ratio: 16 / 9; }
+.wide .video, .sparring .video { aspect-ratio: 16 / 9; }
+.sparring { max-width: 1000px; margin: clamp(3rem, 6vw, 6rem) 0 calc(-1 * clamp(2rem, 5vw, 5rem)) auto; }
+/* Stands on the top edge of the first video */
+.shoulder { width: 31vw; margin: -31vw 3vw -6px auto; position: relative; z-index: 1; }
 .video > * { position: absolute; inset: 0; width: 100%; height: 100%; }
 .video img { height: 100%; object-fit: cover; }
 .play { position: absolute; left: 0; bottom: 0; padding: .8em 1.2em; background: var(--gold); color: var(--ink); font-weight: 700; }
@@ -140,6 +138,11 @@ figcaption a { font-weight: 400; flex: none; }
 .email { display: inline-block; font-size: clamp(1.15rem, 3.1vw, 3.25rem); font-weight: 700; letter-spacing: -.04em; margin-top: .5rem; }
 .contact .button { margin-bottom: 3rem; }
 footer { padding-block: 1.5rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 2rem; }
+
+/* All four nationals photos are 3:2, so two fit per row */
+@media (min-width: 768px) {
+  #panel-nationals .photos { --unit: 30%; }
+}
 
 @media (max-width: 1023px) {
   h2 { filter: url(#rough-small); -webkit-mask-size: 260px; mask-size: 260px; }
@@ -162,8 +165,8 @@ footer { padding-block: 1.5rem; display: flex; flex-wrap: wrap; justify-content:
   #results > img { position: relative; right: auto; bottom: -2px; width: 88%; margin: 2.5rem auto 0; }
   .flag { width: 21vw; top: -13vw; right: 5vw; }
   #next h2 { margin-top: 21vw; }
-  .photos { columns: 1; }
-  .showcase { grid-template-columns: 1fr; }
+  .photos { --unit: 60%; }
+  .shoulder { width: 68%; margin: 0 0 -4px auto; }
 }
 
 @media (prefers-reduced-motion: reduce) {
